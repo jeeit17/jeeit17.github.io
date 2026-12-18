@@ -223,10 +223,20 @@
       padding-top: 4px;
     }
     .paper-thumb img,
-    .paper-thumb video {
+    .paper-thumb video,
+    .paper-thumb .thumb-placeholder {
       width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+      background: #fff;
       border-radius: 6px;
       border: 1px solid var(--color-border);
+    }
+
+    .thumb-placeholder {
+      background: #f2f2f2 !important;
+      box-sizing: border-box;
     }
 
     .paper-info {
@@ -374,8 +384,14 @@
       <h2>News</h2>
       <ul class="news-list">
         <li>
+          <span class="news-date">12/2026</span>
+          <span>Our paper <strong>ATLAS</strong> is accepted to <span class="news-venue">ICLR 2027</span>.</span>
+
+          <!-- <span>Our paper <a href="https://arxiv.org/abs/2603.22042"><strong>HyFL-CLIP</strong></a> is accepted to <span class="news-venue">CVPR 2026</span>.</span> -->
+        </li>
+        <li>
           <span class="news-date">06/2026</span>
-          <span>Our paper <a href="https://arxiv.org/abs/2607.00428"></a> <strong>HyFL-CLIP</strong></a> is accepted to <span class="news-venue">ECCV 2026</span>.</span>
+          <span>Our paper <a href="https://arxiv.org/abs/2607.00428"><strong>HyFL-CLIP</strong></a> is accepted to <span class="news-venue">ECCV 2026</span>.</span>
 
           <!-- <span>Our paper <a href="https://arxiv.org/abs/2603.22042"><strong>HyFL-CLIP</strong></a> is accepted to <span class="news-venue">CVPR 2026</span>.</span> -->
         </li>
@@ -407,10 +423,34 @@
         <strong>Highlighted</strong> papers are representative works.
       </p>
 
+      <!-- ATLAS -->
+      <div class="paper highlighted">
+        <div class="paper-thumb">
+          <div class="thumb-placeholder"></div>
+        </div>
+        <div class="paper-info">
+          <div class="paper-title">Atomic-to-Composite Distillation via Task-Wise Progress Potentials and Hidden-State Alignment in Vision-Language-Action Models</div>
+          <div class="paper-authors">
+            <a href="https://jeeit17.github.io/">Suh Yoon Jeon*</a>,
+            <span class="me">Ji Ha Jang*</span>,
+            <a href="https://jeeit17.github.io/">Hyunjin Cho</a>,
+            <a href="https://jeeit17.github.io/">Chaeeun Lee</a>,
+            <a href="https://jeeit17.github.io/">YongHyeok Seo</a>,
+            <a href="https://jeeit17.github.io/">Yuhyeon Hwang</a>,
+            <a href="https://jeeit17.github.io/">Dongin Shin</a>,
+            <a href="https://scholar.google.co.kr/citations?user=3jLuG64AAAAJ&hl=ko">Se Young Chun</a>
+          </div>
+          <div class="paper-venue"><em>ICLR</em>, 2027</div>
+          <p class="paper-desc">
+            We propose ATLAS, an end-to-end RL framework that closes the atomic-to-composite gap in Vision-Language-Action models by leveraging the policy's own atomic-task competence. ATLAS combines task-wise progress potential shaping, which composes progress potentials learned from atomic rollouts into dense, phase-aware rewards, with phase-conditioned hidden-state alignment, which aligns composite-conditioned representations with their atomic counterparts. ATLAS outperforms zero-shot VLA baselines, standard PPO, and progress-reward approaches by up to 33 points on RoboLab and 40 points in real-world experiments.
+          </p>
+        </div>
+      </div>
+
       <!-- HyFL-CLIP -->
       <div class="paper highlighted">
         <div class="paper-thumb">
-          <img src="images/hyfl_motivation.png" alt="HyFL motivation figure">
+          <img src="images/hyfl_motivation_web.jpg" width="960" height="451" loading="lazy" decoding="async" alt="HyFL motivation figure">
         </div>
         <div class="paper-info">
           <div class="paper-title">HyFL-CLIP: Hyperbolic Fine-Tuning of CLIP for Robust Long-Context Understanding</div>
@@ -425,7 +465,7 @@
           <div class="paper-links">
             <a href="https://janeyeon.github.io/hyflclip">project page</a>
             <a href="https://github.com/janeyeon/hyfl-clip">code</a> 
-            <a href="https://arxiv.org/abs/2607.004282">paper</a>
+            <a href="https://arxiv.org/abs/2607.00428">paper</a>
           </div>
           <p class="paper-desc">
             We propose HyFL-CLIP (Hyperbolic fine-tuning of CLIP) for enhancing long-context image-text alignment in CLIP. HyFL-CLIP models hierarchical part-to-whole semantics in hyperbolic space by linking long descriptions, short textual components, and images. It achieves robust performance on long-context retrieval, perturbation-robust retrieval, intra-modality retrieval, and short-text retrieval benchmarks.
@@ -436,7 +476,7 @@
       <!-- UNCHA -->
       <div class="paper highlighted">
         <div class="paper-thumb">
-          <img src="images/motivation_fig.png" alt="UNCHA motivation figure">
+          <img src="images/motivation_fig_web.jpg" width="960" height="714" loading="lazy" decoding="async" alt="UNCHA motivation figure">
         </div>
         <div class="paper-info">
           <div class="paper-title">Uncertainty-guided Compositional Hyperbolic Alignment with Part-to-Whole Semantic Representativeness</div>
