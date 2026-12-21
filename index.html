@@ -161,6 +161,20 @@
       color: var(--color-text);
     }
 
+    .track-title {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: 36px 0 4px;
+      color: var(--color-text);
+    }
+    .track-desc {
+      color: var(--color-text-secondary);
+      font-size: 0.92rem;
+      font-style: italic;
+      margin-bottom: 4px;
+    }
+
     .section-intro {
       color: var(--color-text-secondary);
       margin-bottom: 24px;
@@ -359,12 +373,15 @@
           <a href="https://en.snu.ac.kr/index.html">Seoul National University (SNU)</a>,
           advised by <a href="https://icl.snu.ac.kr/pi">Prof. Se Young Chun</a>.
           I earned my B.S. degree in ECE at Seoul National University.
+          My research focuses on <strong>compositionality</strong> in two directions:
+          <strong>compositional multimodal understanding</strong>, learning how parts form a whole across vision, language, audio, and 3D,
+          and <strong>compositional robot learning</strong>, teaching vision-language-action models to compose atomic skills into long-horizon tasks.
         </p>
         <p class="keywords">
           <strong>Research Keywords</strong>&ensp;
-          <span class="keyword-tag">Multimodal AI</span>
-          <span class="keyword-tag">Generative AI</span>
-          <span class="keyword-tag">Commonsense AI</span>
+          <span class="keyword-tag">Compositionality</span>
+          <span class="keyword-tag">Multimodal Understanding</span>
+          <span class="keyword-tag">Robot Learning</span>
         </p>
         <div class="links">
           <a href="mailto:jeeit17@snu.ac.kr">📧 Email</a>
@@ -414,9 +431,121 @@
       </ul>
     </div>
 
-    <!-- Submitted -->
+    <!-- Research -->
     <div class="section">
-      <h2>Submitted</h2>
+      <h2>Research</h2>
+      <p class="section-intro">
+        My research studies <strong>compositionality</strong>: how models build an understanding of a whole from its parts across vision, language, audio, and 3D,
+        and how embodied agents compose atomic skills into long-horizon behavior.
+      </p>
+
+      <h3 class="track-title">Compositional Multimodal Understanding</h3>
+      <p class="track-desc">Part-to-whole structure in vision, language, audio, and 3D.</p>
+
+      <!-- U-SAVER -->
+      <div class="paper">
+        <div class="paper-thumb">
+          <img src="images/usaver_web.gif" width="960" height="540" loading="lazy" decoding="async" alt="U-SAVER motivation and results">
+        </div>
+        <div class="paper-info">
+          <div class="paper-title">Unified Stereo Audio-Video Generation and Re-rendering under Camera Motion</div>
+          <div class="paper-authors">
+            <span class="me">Ji Ha Jang*</span>,
+            <a href="https://jeeit17.github.io/">Suh Yoon Jeon*</a>,
+            <a href="https://jeeit17.github.io/">Chaeeun Lee*</a>,
+            <a href="https://jeeit17.github.io/">Junghun James Kim</a>,
+            <a href="https://scholar.google.co.kr/citations?user=3jLuG64AAAAJ&hl=ko">Se Young Chun</a>
+          </div>
+          <div class="paper-venue"><em>Under review</em></div>
+          <div class="paper-links">
+            <a href="https://github.com/jeeit17/usaver-code">code</a>
+            <a href="https://huggingface.co/jeeit17/usaver">model</a>
+            <a href="papers/U-SAVER.pdf">paper</a>
+          </div>
+          <p class="paper-desc">
+            We propose U-SAVER, a unified framework for text-to-stereo audio-video generation, video-to-stereo audio generation, and camera-controlled audiovisual re-rendering. We build a relative-motion audio-visual dataset by re-rendering 360-degree videos with ambisonic audio along diverse camera trajectories, and introduce attention-guided spatial alignment, which guides video-to-audio attention to localize sound sources and makes the generated stereo audio follow them without any external detector. U-SAVER outperforms or performs on par with task-specific baselines on all three tasks.
+          </p>
+        </div>
+      </div>
+
+      <!-- HyFL-CLIP -->
+      <div class="paper">
+        <div class="paper-thumb">
+          <img src="images/hyfl_web.gif" width="960" height="540" loading="lazy" decoding="async" alt="HyFL-CLIP motivation and results">
+        </div>
+        <div class="paper-info">
+          <div class="paper-title">HyFL-CLIP: Hyperbolic Fine-Tuning of CLIP for Robust Long-Context Understanding</div>
+          <div class="paper-authors">
+            <span class="me">Ji Ha Jang*</span>,
+            <a href="https://jeeit17.github.io/">Hayeon Kim*</a>,
+            <a href="https://jeeit17.github.io/">Chulwon Lee</a>,
+            <a href="https://jeeit17.github.io/">Junghun James Kim</a>,
+            <a href="https://scholar.google.co.kr/citations?user=3jLuG64AAAAJ&hl=ko">Se Young Chun</a>
+          </div>
+          <div class="paper-venue"><em>ECCV</em>, 2026</div>
+          <div class="paper-links">
+            <a href="https://janeyeon.github.io/hyflclip">project page</a>
+            <a href="https://github.com/janeyeon/hyfl-clip">code</a> 
+            <a href="https://arxiv.org/abs/2607.00428">paper</a>
+          </div>
+          <p class="paper-desc">
+            We propose HyFL-CLIP (Hyperbolic fine-tuning of CLIP) for enhancing long-context image-text alignment in CLIP. HyFL-CLIP models hierarchical part-to-whole semantics in hyperbolic space by linking long descriptions, short textual components, and images. It achieves robust performance on long-context retrieval, perturbation-robust retrieval, intra-modality retrieval, and short-text retrieval benchmarks.
+          </p>
+        </div>
+      </div>
+
+      <!-- UNCHA -->
+      <div class="paper">
+        <div class="paper-thumb">
+          <img src="images/uncha_web.gif" width="960" height="540" loading="lazy" decoding="async" alt="UNCHA motivation and results">
+        </div>
+        <div class="paper-info">
+          <div class="paper-title">Uncertainty-guided Compositional Hyperbolic Alignment with Part-to-Whole Semantic Representativeness</div>
+          <div class="paper-authors">
+            <a href="https://jeeit17.github.io/">Hayeon Kim*</a>,
+            <span class="me">Ji Ha Jang*</span>,
+            <a href="https://scholar.google.co.kr/citations?user=3jLuG64AAAAJ&hl=ko">Se Young Chun</a>
+          </div>
+          <div class="paper-venue"><em>CVPR</em>, 2026 Highlight</div>
+          <div class="paper-links">
+            <a href="https://jeeit17.github.io/UNCHA-project_page/">project page</a>
+            <a href="https://github.com/jeeit17/UNCHA">code</a>
+            <a href="https://arxiv.org/abs/2603.22042">paper</a>
+          </div>
+          <p class="paper-desc">
+            We propose UNCHA for enhancing hyperbolic VLMs. UNCHA models part-to-whole semantic representativeness with hyperbolic uncertainty, assigning lower uncertainty to more representative parts and higher uncertainty to less representative ones. UNCHA achieves state-of-the-art performance on zero-shot classification, retrieval, and multi-label classification benchmarks.
+          </p>
+        </div>
+      </div>
+
+      <!-- RoMaP -->
+      <div class="paper">
+        <div class="paper-thumb">
+          <video width="100%" muted autoplay loop playsinline>
+            <source src="videos/RoMaP.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="paper-info">
+          <div class="paper-title">RoMaP: Robust 3D-Masked Part-level Editing in 3D Gaussian Splatting with Regularized Score Distillation Sampling</div>
+          <div class="paper-authors">
+            <a href="https://jeeit17.github.io/">Hayeon Kim*</a>,
+            <span class="me">Ji Ha Jang*</span>,
+            <a href="https://scholar.google.co.kr/citations?user=3jLuG64AAAAJ&hl=ko">Se Young Chun</a>
+          </div>
+          <div class="paper-venue"><em>ICCV</em>, 2025</div>
+          <div class="paper-links">
+            <a href="https://janeyeon.github.io/romap">project page</a>
+            <a href="https://github.com/janeyeon/romap-code">code</a>
+            <a href="https://arxiv.org/abs/2507.11061">paper</a>
+          </div>
+          <p class="paper-desc">
+            We propose RoMaP, a novel framework for local 3D Gaussian editing that enables precise and flexible part-level modifications. RoMaP introduces a geometry-aware 3D mask prediction module and a regularized SDS loss to constrain edits to target regions while preserving context.
+          </p>
+        </div>
+      </div>
+
+      <h3 class="track-title">Compositional Robot Learning</h3>
+      <p class="track-desc">From atomic skills to composite tasks in vision-language-action models.</p>
 
       <!-- ComFa -->
       <div class="paper">
@@ -447,44 +576,8 @@
         </div>
       </div>
 
-      <!-- U-SAVER -->
-      <div class="paper">
-        <div class="paper-thumb">
-          <img src="images/usaver_web.gif" width="960" height="540" loading="lazy" decoding="async" alt="U-SAVER motivation and results">
-        </div>
-        <div class="paper-info">
-          <div class="paper-title">Unified Stereo Audio-Video Generation and Re-rendering under Camera Motion</div>
-          <div class="paper-authors">
-            <span class="me">Ji Ha Jang*</span>,
-            <a href="https://jeeit17.github.io/">Suh Yoon Jeon*</a>,
-            <a href="https://jeeit17.github.io/">Chaeeun Lee*</a>,
-            <a href="https://jeeit17.github.io/">Junghun James Kim</a>,
-            <a href="https://scholar.google.co.kr/citations?user=3jLuG64AAAAJ&hl=ko">Se Young Chun</a>
-          </div>
-          <div class="paper-venue"><em>Under review</em></div>
-          <div class="paper-links">
-            <a href="https://github.com/jeeit17/usaver-code">code</a>
-            <a href="https://huggingface.co/jeeit17/usaver">model</a>
-            <a href="papers/U-SAVER.pdf">paper</a>
-          </div>
-          <p class="paper-desc">
-            We propose U-SAVER, a unified framework for text-to-stereo audio-video generation, video-to-stereo audio generation, and camera-controlled audiovisual re-rendering. We build a relative-motion audio-visual dataset by re-rendering 360-degree videos with ambisonic audio along diverse camera trajectories, and introduce attention-guided spatial alignment, which guides video-to-audio attention to localize sound sources and makes the generated stereo audio follow them without any external detector. U-SAVER outperforms or performs on par with task-specific baselines on all three tasks.
-          </p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Research -->
-    <div class="section">
-      <h2>Research</h2>
-      <p class="section-intro">
-        I'm interested in multimodal, generative, commonsense AI, and low-level computer vision.
-        My work is driven by a deep curiosity about how AI can better understand and interact with the complexities of the world, combining various modalities.
-        <strong>Highlighted</strong> papers are representative works.
-      </p>
-
       <!-- ATLAS -->
-      <div class="paper highlighted">
+      <div class="paper">
         <div class="paper-thumb">
           <img src="images/atlas_web.gif" width="960" height="540" loading="lazy" decoding="async" alt="ATLAS motivation and results">
         </div>
@@ -512,84 +605,8 @@
         </div>
       </div>
 
-      <!-- HyFL-CLIP -->
-      <div class="paper highlighted">
-        <div class="paper-thumb">
-          <img src="images/hyfl_web.gif" width="960" height="540" loading="lazy" decoding="async" alt="HyFL-CLIP motivation and results">
-        </div>
-        <div class="paper-info">
-          <div class="paper-title">HyFL-CLIP: Hyperbolic Fine-Tuning of CLIP for Robust Long-Context Understanding</div>
-          <div class="paper-authors">
-            <span class="me">Ji Ha Jang*</span>,
-            <a href="https://jeeit17.github.io/">Hayeon Kim*</a>,
-            <a href="https://jeeit17.github.io/">Chulwon Lee</a>,
-            <a href="https://jeeit17.github.io/">Junghun James Kim</a>,
-            <a href="https://scholar.google.co.kr/citations?user=3jLuG64AAAAJ&hl=ko">Se Young Chun</a>
-          </div>
-          <div class="paper-venue"><em>ECCV</em>, 2026</div>
-          <div class="paper-links">
-            <a href="https://janeyeon.github.io/hyflclip">project page</a>
-            <a href="https://github.com/janeyeon/hyfl-clip">code</a> 
-            <a href="https://arxiv.org/abs/2607.00428">paper</a>
-          </div>
-          <p class="paper-desc">
-            We propose HyFL-CLIP (Hyperbolic fine-tuning of CLIP) for enhancing long-context image-text alignment in CLIP. HyFL-CLIP models hierarchical part-to-whole semantics in hyperbolic space by linking long descriptions, short textual components, and images. It achieves robust performance on long-context retrieval, perturbation-robust retrieval, intra-modality retrieval, and short-text retrieval benchmarks.
-          </p>
-        </div>
-      </div>
-
-      <!-- UNCHA -->
-      <div class="paper highlighted">
-        <div class="paper-thumb">
-          <img src="images/uncha_web.gif" width="960" height="540" loading="lazy" decoding="async" alt="UNCHA motivation and results">
-        </div>
-        <div class="paper-info">
-          <div class="paper-title">Uncertainty-guided Compositional Hyperbolic Alignment with Part-to-Whole Semantic Representativeness</div>
-          <div class="paper-authors">
-            <a href="https://jeeit17.github.io/">Hayeon Kim*</a>,
-            <span class="me">Ji Ha Jang*</span>,
-            <a href="https://scholar.google.co.kr/citations?user=3jLuG64AAAAJ&hl=ko">Se Young Chun</a>
-          </div>
-          <div class="paper-venue"><em>CVPR</em>, 2026 Highlight</div>
-          <div class="paper-links">
-            <a href="https://jeeit17.github.io/UNCHA-project_page/">project page</a>
-            <a href="https://github.com/jeeit17/UNCHA">code</a>
-            <a href="https://arxiv.org/abs/2603.22042">paper</a>
-          </div>
-          <p class="paper-desc">
-            We propose UNCHA for enhancing hyperbolic VLMs. UNCHA models part-to-whole semantic representativeness with hyperbolic uncertainty, assigning lower uncertainty to more representative parts and higher uncertainty to less representative ones. UNCHA achieves state-of-the-art performance on zero-shot classification, retrieval, and multi-label classification benchmarks.
-          </p>
-        </div>
-      </div>
-
-      <!-- RoMaP -->
-      <div class="paper highlighted">
-        <div class="paper-thumb">
-          <video width="100%" muted autoplay loop playsinline>
-            <source src="videos/RoMaP.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="paper-info">
-          <div class="paper-title">RoMaP: Robust 3D-Masked Part-level Editing in 3D Gaussian Splatting with Regularized Score Distillation Sampling</div>
-          <div class="paper-authors">
-            <a href="https://jeeit17.github.io/">Hayeon Kim*</a>,
-            <span class="me">Ji Ha Jang*</span>,
-            <a href="https://scholar.google.co.kr/citations?user=3jLuG64AAAAJ&hl=ko">Se Young Chun</a>
-          </div>
-          <div class="paper-venue"><em>ICCV</em>, 2025</div>
-          <div class="paper-links">
-            <a href="https://janeyeon.github.io/romap">project page</a>
-            <a href="https://github.com/janeyeon/romap-code">code</a>
-            <a href="https://arxiv.org/abs/2507.11061">paper</a>
-          </div>
-          <p class="paper-desc">
-            We propose RoMaP, a novel framework for local 3D Gaussian editing that enables precise and flexible part-level modifications. RoMaP introduces a geometry-aware 3D mask prediction module and a regularized SDS loss to constrain edits to target regions while preserving context.
-          </p>
-        </div>
-      </div>
-
       <!-- INTRA -->
-      <div class="paper highlighted">
+      <div class="paper">
         <div class="paper-thumb">
           <video width="100%" muted autoplay loop playsinline>
             <source src="videos/INTRA.mp4" type="video/mp4">
@@ -612,6 +629,9 @@
           </p>
         </div>
       </div>
+
+      <h3 class="track-title">Earlier Work</h3>
+      <p class="track-desc">3D generative models.</p>
 
       <!-- PODIA-3D -->
       <div class="paper">
